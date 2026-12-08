@@ -1,0 +1,17 @@
+{
+  "说明": "人工标注的预期异常码。重复发票检测是双向的，因此 0001 与 0006 都会命中。",
+  "cases": [
+    {"invoice_id": "INV-2026-0001", "expected": ["DUPLICATE_INVOICE"]},
+    {"invoice_id": "INV-2026-0002", "expected": ["AMOUNT_MISMATCH", "UNIT_PRICE_ABNORMAL"]},
+    {"invoice_id": "INV-2026-0003", "expected": ["TAX_ABNORMAL"]},
+    {"invoice_id": "INV-2026-0004", "expected": ["QUANTITY_MISMATCH", "UNIT_PRICE_ABNORMAL"]},
+    {"invoice_id": "INV-2026-0005", "expected": ["VENDOR_BLOCKED"]},
+    {"invoice_id": "INV-2026-0006", "expected": ["DUPLICATE_INVOICE"]},
+    {"invoice_id": "INV-2026-0007", "expected": ["AMOUNT_MISMATCH", "UNIT_PRICE_ABNORMAL"]},
+    {"invoice_id": "INV-2026-0008", "expected": ["AMOUNT_MISMATCH", "TAX_ABNORMAL", "QUANTITY_MISMATCH"]},
+    {"invoice_id": "INV-2026-0009", "expected": []},
+    {"invoice_id": "INV-2026-0010", "expected": []},
+    {"invoice_id": "INV-2026-0011", "expected": []},
+    {"invoice_id": "INV-2026-0012", "expected": []}
+  ]
+}
